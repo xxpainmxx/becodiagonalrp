@@ -1,0 +1,6 @@
+{
+  "name": "Beco Diagonal RP — Portal Oficial",
+  "description": "Portal oficial do servidor Beco Diagonal RP: explore o universo mágico, conheça as quatro casas, solicite sua whitelist, conecte seu Discord e acesse a Área do Jogador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
